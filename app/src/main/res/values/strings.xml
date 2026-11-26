@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">온점핑</string>
+    <string name="error_title">인터넷에 연결할 수 없어요</string>
+    <string name="error_message">네트워크 상태를 확인한 뒤 다시 시도해 주세요.</string>
+    <string name="error_retry">다시 시도</string>
+    <string name="exit_title">온점핑</string>
+    <string name="exit_message">앱을 종료할까요?</string>
+    <string name="exit_cancel">취소</string>
+    <string name="exit_confirm">종료</string>
+</resources>
