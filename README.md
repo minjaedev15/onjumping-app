@@ -11,8 +11,11 @@
 | 대상 SDK | 35 |
 | 언어 | Kotlin + Gradle (Kotlin DSL) |
 | 앱 이름 | 온점핑 |
+| 버전 | 1.1 (versionCode 2) |
 
 ## APK 받기
+
+> 웹앱이 PWA(홈 화면 설치)를 지원하므로, 폰에서는 브라우저의 **앱 다운로드 → 앱 설치하기 (PWA)** 로 설치하는 쪽이 더 간단합니다. 이 APK는 예전에 설치한 사용자를 위한 웹뷰 앱입니다.
 
 - 최신 빌드: **https://github.com/minjaedev15/onjumping-app/releases/tag/latest-apk** → `app-debug.apk` 내려받아 설치
 - Actions 실행 기록의 아티팩트(`onjumping-debug-apk`)에서도 받을 수 있습니다.
@@ -26,6 +29,7 @@
 - **뒤로가기**: 웹뷰 히스토리를 먼저 따라가고(`canGoBack()`), 첫 화면에서는 "앱을 종료할까요?" 확인 후 종료.
 - **당겨서 새로고침**: `SwipeRefreshLayout` + 브랜드 색 인디케이터, 상단 3dp 로딩 진행바.
 - **오프라인/오류 화면**: 메인 프레임 로드 실패 시 안내 화면과 `다시 시도` 버튼.
+- **파일 선택기**: 공지 이미지 `<input type="file" accept="image/*">` 를 누르면 `WebChromeClient.onShowFileChooser` 가 안드로이드 사진/파일 선택기를 열어, 웹뷰에서도 사진을 올릴 수 있습니다(`allowContentAccess` 허용).
 - **외부 링크**: `tel:`, `mailto:`, 카카오톡 등 http(s) 가 아닌 링크는 해당 앱으로 넘기고, 다운로드 링크는 기본 브라우저로 엽니다.
 - **디자인**: 상태바·내비게이션바 `#5865F2`, 배경 `#F3F5F9`, 타이틀바 없는 풀스크린. 앱 아이콘은 브랜드 색 + 체크 표시(적응형 아이콘 포함).
 - 민감 정보(비밀번호·토큰·키)는 코드에 넣지 않았습니다. 로그인은 웹앱 화면에서 직접 합니다.
